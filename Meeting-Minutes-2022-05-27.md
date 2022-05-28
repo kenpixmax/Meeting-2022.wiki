@@ -14,7 +14,7 @@ Updates
 
 幣別           | 算力  
 --------------|:-----
-BTC    | 209.87 EH/s 
+BTC    | 218.87 EH/s 
 ETH    | 1.03 PH/s 
 ETC    | 23.79 TH/s
 RVN    | 2.63 TH/s
@@ -35,10 +35,20 @@ RVN    | 2.63 TH/s
 
 BTC
 
-Pool           | Share | Hashrate | Tx Fees % of Block Reward
+Pool           | Share | Hashrate | Pool Fees
 --------------|:-----|:-----|:-----
-Foundry USA   | 20.98% | 44.75 EH/s | 2.01 %
-F2Pool        | 16.08% | 34.31 EH/s | 2.23 %
-AntPool       | 13.29% | 28.34 EH/s | 1.69 %
-Poolin        | 12.35% | 26.35 EH/s | 1.74 %
-Binance Pool  | 10.26% | 21.88 EH/s | 1.57 %
+Foundry USA   | 20.3% | 47.81 EH/s | 2.01 %
+AntPool        | 14% | 33.1 EH/s | 4 %
+F2Pool       | 13.8% | 32.49 EH/s | 2.5 %
+Poolin        | 10.34% | 24.59 EH/s | 2.5 %
+Binance Pool  | 10.2% | 24.02 EH/s | 2.5 %
+
+ETH
+
+Pool           | Share | Hashrate | Pool Fees
+--------------|:-----|:-----|:-----
+ethermine   | 30% | 300.24 TH/s | 1 %
+F2Pool        | 15% | 150.8 TH/s | 2 %
+Poolin       | 12.3% | 123.28 TH/s | 1 %
+hiveon       | 11.64% | 116.43 TH/s | 0 %
+2miners  | 6.7% | 67.35 TH/s | 1 %
