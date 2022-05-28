@@ -32,3 +32,13 @@ RVN    | 2.63 TH/s
 1 EH/s = 1,000,000,000,000,000,000 H/s
 
 2. 各家礦池抽成與市占
+
+BTC
+
+Pool           | Share | Hashrate | Tx Fees % of Block Reward
+--------------|:-----|:-----|:-----
+Foundry USA   | 20.98% | 44.75 EH/s | 2.01 %
+F2Pool        | 16.08% | 34.31 EH/s | 2.23 %
+AntPool       | 13.29% | 28.34 EH/s | 1.69 %
+Poolin        | 12.35% | 26.35 EH/s | 1.74 %
+Binance Pool  | 10.26% | 21.88 EH/s | 1.57 %
