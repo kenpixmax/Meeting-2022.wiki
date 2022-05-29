@@ -1,6 +1,6 @@
 Action Items
 
-- [ ] 多少算力才值得做礦池 (ETH/ETC/RVN/BTC) @Kenneth
+- [x] 多少算力才值得做礦池 (ETH/ETC/RVN/BTC) @Kenneth
 - [ ] 營運礦池成本 @Kenneth
 - [x] 各家礦池抽成與市占(ETH/ETC/RVN/BTC) @Kenneth
 - [x] 全網算力有多少 @Kenneth
