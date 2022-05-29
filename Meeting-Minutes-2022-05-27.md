@@ -87,6 +87,8 @@ ETC
 
 Mining Pool Ranking 3rd
 
+![Alt text](/imgs/etc_ranking.png)
+
 
 Reference
 
