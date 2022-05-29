@@ -72,3 +72,15 @@ flypool        | 19% | 500.5 GH/s | 1 %
 nanopool       | 8.88% | 233.59 GH/s | 1 %
 ravenminer       | 7.56% | 198.97 GH/s | 0.5 %
 miningpoolhub  | 6.26% | 164.73 TH/s | 0.9 %
+
+
+
+Reference
+
+各幣種礦池算力查詢 : https://miningpoolstats.stream/
+
+GPU顯卡算力排名 : https://reurl.cc/l9YbmE
+
+ETH挖礦算力難度查詢 : https://chart.gpumine.org/diff
+
+ETH收益試算網站 : https://whattomine.com/coins/151-eth-ethash
