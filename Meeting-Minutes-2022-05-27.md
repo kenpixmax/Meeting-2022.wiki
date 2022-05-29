@@ -73,6 +73,19 @@ nanopool       | 8.88% | 233.59 GH/s | 1 %
 ravenminer       | 7.56% | 198.97 GH/s | 0.5 %
 miningpoolhub  | 6.26% | 164.73 TH/s | 0.9 %
 
+3. 多少算力才值得做礦池
+
+ETC
+
+公司截至2022/12/31可到貨的算力 (Hashrate)
+
+3,792,000 MH/s
+3,792     GH/s
+3.79	  TH/s
+
+已到達全網17.14%
+
+Mining Pool Ranking 3rd
 
 
 Reference
