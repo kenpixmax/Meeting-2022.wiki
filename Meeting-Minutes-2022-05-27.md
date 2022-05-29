@@ -87,7 +87,7 @@ ETC
 
 Mining Pool Ranking 3rd
 
-![Alt text](https://github.com/kenpixmax/Meeting-2022/imgs/etc_ranking.png)
+![Alt text](https://github.com/kenpixmax/Meeting-2022/blob/main/imgs/etc_ranking.png)
 
 
 Reference
