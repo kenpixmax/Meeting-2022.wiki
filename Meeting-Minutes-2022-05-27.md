@@ -2,7 +2,7 @@ Action Items
 
 - [ ] 多少算力才值得做礦池 (ETH/ETC/RVN/BTC) @Kenneth
 - [ ] 營運礦池成本 @Kenneth
-- [ ] 各家礦池抽成與市占(ETH/ETC/RVN/BTC) @Kenneth
+- [x] 各家礦池抽成與市占(ETH/ETC/RVN/BTC) @Kenneth
 - [x] 全網算力有多少 @Kenneth
 - [ ] W1/W2可以挖幾種幣 @Weiting
 - [ ] 占了全網算力多少?可以做甚麼?有麼好處? @Kenneth
@@ -52,3 +52,23 @@ F2Pool        | 15% | 150.8 TH/s | 2 %
 Poolin       | 12.3% | 123.28 TH/s | 1 %
 hiveon       | 11.64% | 116.43 TH/s | 0 %
 2miners  | 6.7% | 67.35 TH/s | 1 %
+
+ETC
+
+Pool           | Share | Hashrate | Pool Fees
+--------------|:-----|:-----|:-----
+ethermine   | 33.8% | 8.41 TH/s | 1 %
+2miners        | 16.9% | 4.21 TH/s | 2 %
+hiveon       | 12.7% | 3.16 TH/s | 0 %
+F2Pool       | 6.75% | 1.68 TH/s | 3 %
+nanopool  | 5.79% | 1.44 TH/s | 1 %
+
+RVN
+
+Pool           | Share | Hashrate | Pool Fees
+--------------|:-----|:-----|:-----
+2miners   | 32% | 842.11 GH/s | 1 %
+flypool        | 19% | 500.5 GH/s | 1 %
+nanopool       | 8.88% | 233.59 GH/s | 1 %
+ravenminer       | 7.56% | 198.97 GH/s | 0.5 %
+miningpoolhub  | 6.26% | 164.73 TH/s | 0.9 %
