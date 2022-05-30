@@ -1,7 +1,7 @@
 Action Items
 
 - [x] 多少算力才值得做礦池 (ETH/ETC/RVN/BTC) @Kenneth
-- [ ] 營運礦池成本 @Kenneth
+- [x] 營運礦池成本 @Kenneth
 - [x] 各家礦池抽成與市占(ETH/ETC/RVN/BTC) @Kenneth
 - [x] 全網算力有多少 @Kenneth
 - [ ] W1/W2可以挖幾種幣 @Weiting
@@ -91,6 +91,19 @@ Mining Pool Ranking 3rd
 
 ![Alt text](https://github.com/kenpixmax/Meeting-2022/blob/main/imgs/etc_ranking.png)
 
+4. 營運礦池成本 (以阿里雲為例)
+
+CPU : 4核
+
+DDR : 16GB
+
+System HD : 50GB
+
+Data HD : 2TB
+
+Fee : 591.36 USD/Month + 0.081 USD/GB
+
+![Alt text](https://github.com/kenpixmax/Meeting-2022/blob/main/imgs/Full_Node_fee.png)
 
 Reference
 
