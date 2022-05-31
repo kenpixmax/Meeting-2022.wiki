@@ -6,7 +6,7 @@ Action Items
 - [x] 全網算力有多少 @Kenneth
 - [ ] W1/W2可以挖幾種幣 @Weiting
 - [ ] 占了全網算力多少?可以做甚麼?有麼好處? @Kenneth
-- [ ] 全網算力改變影響?挖幣速度?效率? @Kenneth
+- [x] 全網算力改變影響?挖幣速度?效率? @Kenneth
 - [ ] 公司錢包如何建立?與高速團隊討論 @Weiting
 
 Updates
@@ -104,6 +104,14 @@ Data HD : 2TB
 Fee : 591.36 USD/Month + 0.081 USD/GB
 
 ![Alt text](https://github.com/kenpixmax/Meeting-2022/blob/main/imgs/Full_Node_fee.png)
+
+5. 全網算力改變影響?
+
+Miner up --> Network Hashrate (nethash) up --> difficuty up --> The reward of the miner will be the same
+
+difficulty/nethash = block time
+
+https://2miners.com/blog/mining-difficulty-and-network-hashrate-explained/
 
 Reference
 
